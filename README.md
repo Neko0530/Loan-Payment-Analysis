@@ -19,7 +19,7 @@ All fields come from a single table: **Loan payments data**.
 
 ## Report Pages
 
-### Page 1 — Summary
+### Page 1: Summary
 
 A clean overview built around five KPI cards.
 
@@ -37,7 +37,7 @@ A clean overview built around five KPI cards.
 |---|---|---|
 | Clustered column chart | Loan count by `loan_status` | Immediate read on how the portfolio splits between paid-off and outstanding loans |
 
-### Page 2 — Loan Payment Analysis (Detailed View)
+### Page 2: Loan Payment Analysis (Detailed View)
 
 The report's default landing page, titled **"LOAN PAYMENT ANALYSIS."** Repeats the five headline KPI cards from Page 1, then breaks the portfolio down further by demographics.
 
@@ -49,7 +49,7 @@ The report's default landing page, titled **"LOAN PAYMENT ANALYSIS."** Repeats t
 | Column chart | Loan count by `loan_status` | Same status breakdown as Page 1, kept here for reference |
 
 **Filters**
-Three slicers — **Gender**, **loan_status**, and **education** — filter the page interactively. For example, selecting "paid off" and "bachelor's degree" updates every visual and KPI card to reflect just that segment.
+Three slicers (**Gender**, **loan_status** and **education**) filter the page interactively. For example, selecting "paid off" and "bachelor's degree" updates every visual and KPI card to reflect just that segment.
 
 ---
 
